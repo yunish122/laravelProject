@@ -29,17 +29,17 @@
 
         <div class="mb-4">
             <label class="block mb-1 text-sm">Profile Visibility</label>
-            <select class="w-full border rounded-lg p-2">
-            <option>Public</option>
-            <option>Private</option>
+            <select class="w-full border border-gray-400/50 bg-gray-300/40 rounded-lg p-2">
+                <option>Public</option>
+                <option>Private</option>
             </select>
         </div>
 
         <div>
             <label class="block mb-1 text-sm">Data Sharing</label>
-            <select class="w-full border rounded-lg p-2">
-            <option>Disabled</option>
-            <option>Enabled</option>
+            <select class="w-full border-gray-400/50 bg-gray-300/40 border rounded-lg p-2">
+                <option>Disabled</option>
+                <option>Enabled</option>
             </select>
         </div>
         </section>
